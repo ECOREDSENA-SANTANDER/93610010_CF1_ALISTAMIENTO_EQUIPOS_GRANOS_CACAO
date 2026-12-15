@@ -314,7 +314,7 @@
     .titulo.mb-5(data-aos="fade-right")
       img(:src="require('@/assets/curso/tema1/sub.svg')" alt='Imagen decorativa')
       h3.mb-0 Las tostadoras de aire caliente
-     
+    
     
     p.mb-0(data-aos="fade-left") Utilizan una corriente de aire caliente para tostar los granos de forma rápida y homogénea, siendo muy eficientes para producciones a gran escala.
 

@@ -213,7 +213,7 @@ export default {
       tema: 'Componentes y funcionamiento de los equipos.',
       referencia:
         'Cooperación Alemana al Desarrollo – GIZ. (2013). Catálogo de maquinaria para procesamiento de cacao [PDF]. Energypedia.',
-      tipo: 'Pdf',
+      tipo: 'PDF',
       link: 'https://energypedia.info/images/0/08/Maquinaria_para_Cacao.pdf',
     },
     {
@@ -341,7 +341,7 @@ export default {
     {
       referencia:
         'Loyal. (2024, 17 de septiembre). Fabricación de chocolate: el papel de los molinos de bolas y los trituradores de cacao en la alquimia del chocolate.',
-      link: 'https://loyal-machine.com/es/blog/chocolate-milling/',
+      link: '',
     },
   ],
   creditos: [
